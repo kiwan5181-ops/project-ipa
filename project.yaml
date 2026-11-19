@@ -1,0 +1,32 @@
+name: PasangMod
+options:
+  bundleIdPrefix: com.pribadi
+  deploymentTarget:
+    iOS: "14.0"
+targets:
+  PasangMod:
+    type: application
+    platform: iOS
+    sources:
+      - PasangModApp.swift
+      - path: convert_local.py
+        buildPhase: resources
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Pasang Mod
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.pribadi.pasangmod
+        SWIFT_VERSION: "5.0"
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGN_IDENTITY: ""
+        TARGETED_DEVICE_FAMILY: "1"
