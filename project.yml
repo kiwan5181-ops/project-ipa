@@ -1,6 +1,6 @@
 name: PasangMod
 options:
-  bundleIdPrefix: com.aksa
+  bundleIdPrefix: com.aksuy
   deploymentTarget:
     iOS: "14.0"
 targets:
